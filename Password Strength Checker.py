@@ -25,3 +25,4 @@ else:
     print("- One lowercase letter")
     print("- One digit")
     print("- One special character")
+
