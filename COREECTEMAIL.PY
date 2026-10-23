@@ -16,4 +16,3 @@ if "@" in email and "." in email:
             
 else:
     print("Invalid email address")
-    
