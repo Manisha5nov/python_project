@@ -22,7 +22,6 @@ def add_student():
         dbms = float(input("Enter DBMS marks = "))
         os = float(input("Enter OS marks = "))
         web_dev = float(input("Enter WEB marks = "))
-
         # Marks validation
         for m in [python, dbms, os, web_dev]:
             if m < 0 or m > 100:
